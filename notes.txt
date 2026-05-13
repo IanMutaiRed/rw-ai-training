@@ -1,0 +1,5 @@
+pwd - shows the current directory
+ls - lists files and folders
+cd - changes directory
+mkdir - creates a new folder
+rm - deletes files or folders
